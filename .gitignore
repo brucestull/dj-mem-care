@@ -5,3 +5,5 @@ build/
 dist/
 .venv/
 *.sqlite3
+.coverage
+uv.lock

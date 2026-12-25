@@ -21,3 +21,14 @@ Homepage = "https://github.com/brucestull/dj-mem-care"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/dj_mem_care"]
+
+[dependency-groups]
+dev = ["coverage>=7.6"]
+
+[tool.coverage.run]
+source = ["dj_mem_care"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 100

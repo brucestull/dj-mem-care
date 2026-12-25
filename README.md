@@ -26,6 +26,13 @@ Add `"dj_mem_care"` to `INSTALLED_APPS`, then:
 Load your own list instead: `load_confabulations --file path/to/list.json`
 (a JSON list of `{"text": "..."}` objects).
 
+## Tests
+
+    uv run coverage run -m django test --settings=tests.settings
+    uv run coverage report
+
+The second command fails if any line or branch of the app isn't tested.
+
 ## Roadmap
 
 - Responses: a list of suggested responses per confabulation.
